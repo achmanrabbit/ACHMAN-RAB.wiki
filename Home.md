@@ -1,0 +1,2 @@
+Welcome to the ACHMAN-RAB wiki!
+RAB will inherit the advantages of smart contracts on public chains such as ETH and EOS, and can release anonymous assets based on the RAB public chain, promote third-party projects to build their own applications based on the RAB underlying layer, and become a "Swiss online bank" with both privacy and anonymity.
